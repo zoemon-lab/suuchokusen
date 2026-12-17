@@ -1,0 +1,27 @@
+{
+  "name": "スウチョクセン｜正負の数と数直線",
+  "short_name": "スウチョクセン",
+  "description": "「(−3)+(+5)−(−2)」のような式を入れると、0から順に矢印をつないで答えまで1ステップずつ見せます。ひき算は「たす数の符号を変えてたし算に」と言いかえて表示。分数・小数もOK。ほかに、数の大小と絶対値（数直線に並べて不等号の式に）",
+  "id": "/suuchokusen/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#dc2626",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
